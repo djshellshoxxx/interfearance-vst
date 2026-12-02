@@ -1,5 +1,11 @@
 # Interference
 
+<!-- CDL branding -->
+<p><a href="https://djshellshoxxx.github.io/circuitdriftlabs/"><img src="branding/cdl-mark.svg" width="40" height="40" alt="Circuit Drift Labs"></a></p>
+
+**[Circuit Drift Labs](https://djshellshoxxx.github.io/circuitdriftlabs/)** · [All projects](https://djshellshoxxx.github.io/circuitdriftlabs/#projects) · [Branding guide](CDL-BRANDING.md)
+<!-- /CDL branding -->
+
 > The GitHub repository is named **interfearance-vst**; the product is named **Interference**. Use the product name when identifying the plugin and the repository name for source links.
 
 Interference is an audio effect and playable sound source built from **faulty analog signal paths**. It models four
